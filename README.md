@@ -7,9 +7,9 @@ I build practical tools for things I actually use: home security, home inventory
 
 ### What I work with
 
-**Languages:** Python · JavaScript · HTML/CSS · SQL · MIPS assembly
-**Frameworks & tools:** FastAPI · Tkinter · OpenCV · Ultralytics YOLO · SQLite · Docker Compose · MQTT · Home Assistant · Git
-**Interests:** security and home lab, computer vision, FPV drones, local-first software
+- **Languages:** Python · JavaScript · HTML/CSS · SQL · MIPS assembly
+- **Frameworks & tools:** FastAPI · Tkinter · OpenCV · Ultralytics YOLO · SQLite · Docker Compose · MQTT · Home Assistant · Git
+- **Interests:** security and home lab, computer vision, FPV drones, local-first software
 
 ### Featured projects
 
