@@ -26,4 +26,4 @@ Flying FPV drones (studying for FAA Part 107), rock climbing, archery, and rescu
 
 ### Contact
 
-📫 [LinkedIn](https://www.linkedin.com/in/gregory-edison-b48549276)
+📫 [LinkedIn](https://www.linkedin.com/in/gregory-edison-b48549276) · [Instagram](https://www.instagram.com/gregory.edi04)
