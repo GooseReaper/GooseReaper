@@ -23,3 +23,7 @@ I build practical tools for things I actually use: home security, home inventory
 ### Outside of code
 
 Flying FPV drones (studying for FAA Part 107), rock climbing, archery, and rescuing old electronics for the home lab.
+
+### Contact
+
+📫 [LinkedIn](https://www.linkedin.com/in/gregory-edison-b48549276)
